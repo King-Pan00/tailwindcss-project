@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="output.css">
+    <style>
+        section {
+            scroll-margin-top: 4rem; /* 4rem equals h-16 of your nav bar */
+        }
+    </style>
 </head>
 <body class="min-h-screen bg-slate-50 pt-16">
     <nav class="border-b-2 border-blue-100 bg-pink-50 fixed top-0 right-0 left-0 z-50 h-16">
@@ -25,11 +30,11 @@
             <div class="hidden absolute top-16 left-0 right-0 bg-pink-50 border-b border-blue-100 flex-col items-center gap-6 py-6 text-md font-medium shadow-md
                         peer-checked:flex 
                         md:static md:flex md:flex-row md:border-none md:shadow-none md:py-0 md:top-auto md:w-auto">
-                <a href="#about" class="hover:text-blue-300 transition w-full text-center md:w-auto">About</a>
+                <a href="#about-us" class="hover:text-blue-300 transition w-full text-center md:w-auto">About</a>
                 <a href="#services" class="hover:text-blue-300 transition w-full text-center md:w-auto">Service</a>
                 <a href="#pricing" class="hover:text-blue-500 transition w-full text-center md:w-auto">Pricing</a>
                 <a href="#products" class="hover:text-blue-500 transition w-full text-center md:w-auto">Product</a>
-                <a href="#Contact" class="hover:text-blue-500 transition w-full text-center md:w-auto">Contact</a>
+                <a href="#contact" class="hover:text-blue-500 transition w-full text-center md:w-auto">Contact</a>
             </div>
             
             <div class="md:order-3">
@@ -111,7 +116,7 @@
     </header>
 
    
-    <section class="py-16 bg-white">
+    <section id="n" class="py-16 bg-white">
         <div class="container mx-auto px-4 max-w-5xl text-center">
             <div class="text-sm font-bold tracking-widest uppercase text-gray-400 mb-4">WORLD TOP SONG</div>
             <h2 class="text-2xl md:text-4xl text-blue-600 font-semibold mb-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt</h2>
@@ -129,7 +134,7 @@
         </div>
     </section>
 
-    <section class="py-16">
+    <section id="about-us" class="py-16">
         <div class="container mx-auto px-4 max-w-5xl flex flex-col md:flex-row items-center gap-10">
             <div class="w-full md:w-1/2">
                 <img src="/img/taylor swift _ red.webp" alt="About Image" class="h-80 md:h-[400px] w-full object-cover rounded-3xl shadow-md">
@@ -156,7 +161,7 @@
         </div>
     </section>
 
-    <section class="py-16 bg-white">
+    <section id="services" class="py-16 bg-white">
         <div class="container mx-auto px-4 max-w-5xl">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-12">
                 <div>
@@ -216,7 +221,7 @@
         </div>
     </section>
 
-  <section class="bg-pink-100 py-16">
+  <section id="" class="bg-pink-100 py-16">
         <div class="container mx-auto px-4 max-w-5xl flex flex-col md:flex-row gap-8 items-center">
             
             <div class="w-full md:w-2/5">
@@ -314,7 +319,7 @@
         </div>
     </section>
 
-    <section class="py-16 bg-slate-50">
+    <section id="pricing" class="py-16 bg-slate-50">
         <div class="container mx-auto px-4 max-w-5xl">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-12">
                 <div>
@@ -393,7 +398,7 @@
          </div>
      </section>
 
-    <section class="py-16 bg-white">
+    <section id="products" class="py-16 bg-white">
         <div class="container mx-auto px-4 max-w-5xl">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-12">
                 <div>
@@ -461,7 +466,7 @@
         </div>
     </section>
 
-    <section class="py-16 bg-slate-50">
+    <section id="contact" class="py-16 bg-slate-50">
         <div class="container mx-auto px-4 max-w-5xl">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-12">
                 <div>
